@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5d1b5e182420aa4d9ce01b104206049be9af0dc801d220e56e0c184f8f067de4",
-      "source": {
-        "revision": "e03c12351fd0e6d436f777475f82f0992596bc2a",
-        "path": "README.md",
-        "sha256": "3aeb9b3a707bec33d3d5ec7f67c7c08472b9d11d3d06ae6fcf6b1394b018ae7d",
-        "authors": [
-          "Hojin Chu",
-          "Shinya Fujita"
-        ],
-        "locator": "Page 2, Corollary 1.2",
-        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "Every edge of a connected cubic graph on $n\\ge 10$ vertices belongs to a spanning tree having at most $\\lfloor(n+2)/6\\rfloor$ leaves.",
@@ -36,7 +23,44 @@
           "title": "含指定边的少叶生成树",
           "value": "该条核对原文给出的图论结论及其量词。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the exact order threshold and integer rounding in the statement where applicable. A cubic graph with four vertices is the complete graph.",
+        "correspondence": {
+          "conclusion": "Every edge of a connected cubic graph on $n\\ge 10$ vertices belongs to a spanning tree having at most $\\lfloor(n+2)/6\\rfloor$ leaves.",
+          "correspondence": "This result supplies the precise graph-theoretic assertion stated in corollary 1.2.",
+          "definitions": "The selected target file gives the finite graph definitions.",
+          "hypotheses": "Graphs, connectivity and matchings have the scope stated in this result. The order is the number of vertices. The vertex and edge versions of connectivity use their respective deletion rules.",
+          "reviewer": "site-review-H7EJK943zT63FN00wZ2lOijTY_h9ha3nhPisWcoTpic",
+          "scope": "Page 2, Corollary 1.2",
+          "source_statement": "a spanning tree with"
+        },
+        "dependencies": "Mathlib finite sets, graphs and walks. Multigraph targets label individual edges.",
+        "domains": "Finite vertex sets. Multigraph edge identities and weight domains are explicit where used.",
+        "evidence": {
+          "audit_sha256": "74ce4c5c066f0adfef39808e6267cfe794b05b1657fde3eebca051fc60345f9b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fb2ac170e4086e73acd00027ba43a9f03086cad6983048dda8d61ace1151ee06"
+        },
+        "nonvacuity": "Complete and bipartite cubic graphs supply simple finite controls. Larger-order universal claims quantify every graph above the threshold.",
+        "preparer": "site-publication-e03c12351fd0e6d436f777475f82f0992596bc2a",
+        "reviewer": "site-review-H7EJK943zT63FN00wZ2lOijTY_h9ha3nhPisWcoTpic",
+        "source_sha256": "3aeb9b3a707bec33d3d5ec7f67c7c08472b9d11d3d06ae6fcf6b1394b018ae7d",
+        "target_digest": "5d1b5e182420aa4d9ce01b104206049be9af0dc801d220e56e0c184f8f067de4"
+      },
+      "source": {
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 2, Corollary 1.2",
+        "path": "README.md",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026.",
+        "revision": "e03c12351fd0e6d436f777475f82f0992596bc2a",
+        "sha256": "3aeb9b3a707bec33d3d5ec7f67c7c08472b9d11d3d06ae6fcf6b1394b018ae7d"
+      },
+      "state": "ready",
+      "target_digest": "5d1b5e182420aa4d9ce01b104206049be9af0dc801d220e56e0c184f8f067de4"
     }
   }
 }

@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At order ten the bound is two. A spanning Hamilton path gives exactly two leaves.",
+      "clause": "source-claim",
+      "conclusion": "The tree includes the edge and its leaf count is at most the floor of the order plus two divided by six.",
+      "definitions": "The graph order relation gives a spanning subgraph on the same vertex type, and leaves have exactly one neighbor.",
+      "dependencies": "Uses Mathlib IsTree together with the order on graphs and a finite filter for vertices of degree one.",
+      "hypotheses": "The source assumes a connected simple cubic graph. It does not require two-vertex connectivity.",
+      "nonvacuity": "In the cubic pentagonal prism a Hamilton cycle can contain a specified cycle edge and removing another edge gives a spanning path.",
+      "quantifiers": "The order is at least ten, the graph varies universally, and the tree may depend on the prescribed edge.",
+      "scope_and_credit": "The claimed bound is Corollary 1.2, which Chu and Fujita derive from their prescribed-edge result and Proposition 3.4.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fb2ac170e4086e73acd00027ba43a9f03086cad6983048dda8d61ace1151ee06",
+  "repository": "lean4human/L4H-20261214-061859-2BD1-CubicPrescribedEdgeSpanningTreeLeafBound",
+  "reviewer_operation": "site-review-H7EJK943zT63FN00wZ2lOijTY_h9ha3nhPisWcoTpic",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The order is at least ten, the graph varies universally, and the tree may depend on the prescribed edge. The graph order relation gives a spanning subgraph on the same vertex type, and leaves have exactly one neighbor. The source assumes a connected simple cubic graph. It does not require two-vertex connectivity. The tree includes the edge and its leaf count is at most the floor of the order plus two divided by six. At order ten the bound is two. A spanning Hamilton path gives exactly two leaves. In the cubic pentagonal prism a Hamilton cycle can contain a specified cycle edge and removing another edge gives a spanning path.",
+  "source_digest": "3aeb9b3a707bec33d3d5ec7f67c7c08472b9d11d3d06ae6fcf6b1394b018ae7d",
+  "target_id": "proposition"
+}
